@@ -25,12 +25,12 @@
 	},
 	"dependencies": {
 		"@typesafe-ai/sdk": "^0.7.0",
-		"sharp": "^0.35.5"
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.7",
-		"oxfmt": "^0.80.0",
-		"oxlint": "^1.95.0",
+		"@types/node": "^26.6.12",
+		"oxfmt": "^0.83.0",
+		"oxlint": "^1.98.0",
 		"typescript": "^7.0.2"
 	}
 }
